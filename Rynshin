@@ -1,112 +1,231 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<title>Gone Forever: Extinct Animals</title>
-<style>
-body{font-family:Georgia,"Times New Roman",serif;background-color:#f4efe6;color:#2b2620;max-width:720px;margin:0 auto;padding:16px;line-height:1.5}
-h1,h2{color:#9a4a1f}
-h1{text-align:center;font-size:36px;margin-bottom:4px}
-h2{font-size:24px;margin-top:32px}
-table,form{background-color:#fffaf0;box-shadow:3px 3px 8px #c9bfae}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{border:1px solid #e0d6c4;padding:8px;text-align:left}
-th{background-color:#9a4a1f;color:#ffffff}
-li{margin-bottom:6px}
-form{border:1px solid #e0d6c4;border-radius:12px;padding:18px}
-label{display:block;font-weight:bold;margin-top:12px}
-input[type=text],input[type=email],select,textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid #c9bfae;border-radius:6px;font-size:16px;font-family:inherit}
-fieldset{border:1px solid #c9bfae;border-radius:6px;margin-top:12px}
-fieldset label{display:inline;font-weight:normal}
-input[type=submit]{background-color:#9a4a1f;color:#ffffff;border:none;padding:10px 20px;margin-top:14px;border-radius:6px;font-size:16px}
-</style>
+  <title>Gone Forever: Extinct Animals</title>
+
+  <style>
+  
+    body {font-family: Georgia, "Times New Roman", serif;
+          background-color: #f4efe6;
+          background-image: url("animal.jpg");
+          background-size: cover;
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          color: #2b2620;
+          max-width: 720px;
+          margin: 0 auto;
+          padding: 16px;
+          line-height: 1.5;}
+
+    h1 {color: #9a4a1f;
+        font-size: 36px;
+        text-align: center;
+        margin-bottom: 4px;}
+
+    h2 {color: #9a4a1f;
+        font-size: 24px;
+        margin-top: 32px;}
+
+    li {margin-bottom: 6px;}
+
+    .center {text-align: center;}
+
+    .gray {color: #6f665a;}
+
+    table {background-color: #fffaf0;
+           box-shadow: 3px 3px 8px #c9bfae;
+           width: 100%;
+           border-collapse: collapse;
+           font-size: 14px;}
+
+    th {border: 1px solid #e0d6c4;
+        padding: 8px;
+        text-align: left;
+        background-color: #9a4a1f;
+        color: #ffffff;}
+
+    td {border: 1px solid #e0d6c4;
+        padding: 8px;}
+
+    form {background-color: #fffaf0;
+          box-shadow: 3px 3px 8px #c9bfae;
+          border: 1px solid #e0d6c4;
+          border-radius: 12px;
+          padding: 18px;}
+
+    label {display: block;
+           font-weight: bold;
+           margin-top: 12px;}
+
+    input[type="text"] {width: 100%;
+                        box-sizing: border-box;
+                        padding: 10px;
+                        border: 1px solid #c9bfae;
+                        border-radius: 6px;
+                        font-size: 16px;
+                        font-family: inherit;}
+
+    input[type="email"] {width: 100%;
+                         box-sizing: border-box;
+                         padding: 10px;
+                         border: 1px solid #c9bfae;
+                         border-radius: 6px;
+                         font-size: 16px;
+                         font-family: inherit;}
+
+    select {width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            border: 1px solid #c9bfae;
+            border-radius: 6px;
+            font-size: 16px;
+            font-family: inherit;}
+
+    textarea {width: 100%;
+              box-sizing: border-box;
+              padding: 10px;
+              border: 1px solid #c9bfae;
+              border-radius: 6px;
+              font-size: 16px;
+              font-family: inherit;}
+
+    fieldset {border: 1px solid #c9bfae;
+              border-radius: 6px;
+              margin-top: 12px;}
+
+    fieldset label {display: inline;
+                    font-weight: normal;
+                    margin-top: 0;}
+
+    label.checkbox {display: inline;
+                    font-weight: normal;
+                    margin-top: 0;}
+
+    input[type="submit"] {background-color: #9a4a1f;
+                          color: #ffffff;
+                          border: none;
+                          padding: 10px 20px;
+                          margin-top: 14px;
+                          border-radius: 6px;
+                          font-size: 16px;}
+  </style>
 </head>
+
 <body>
 
 <h1>Gone Forever</h1>
-<p style="text-align:center;">A small website about animals that are extinct and why they disappeared.</p>
+<p class="center">A small website about animals that are extinct and why they disappeared.</p>
+
+<h2>What Is Extinction?</h2>
+<p>Extinction is when a species dies out completely and no living members are left anywhere on Earth. Once a species is extinct, it can never come back.</p>
+<p>It usually happens when a species cannot adapt fast enough to changes around it, like losing its habitat, being hunted too much, or facing new predators and diseases.</p>
+<p class="gray">Extinction is a natural process, but humans have made it happen much faster.</p>
 
 <h2>Extinct Animals Table</h2>
 <table>
-<tr><th>Animal</th><th>Place</th><th>Gone by</th><th>Main cause</th></tr>
-<tr><td>Dodo</td><td>Mauritius</td><td>1660s</td><td>Hunting, invasive animals</td></tr>
-<tr><td>Woolly Mammoth</td><td>Arctic</td><td>About 4,000 years ago</td><td>Climate change, hunting</td></tr>
-<tr><td>Thylacine</td><td>Tasmania</td><td>1936</td><td>Hunting, habitat loss</td></tr>
-<tr><td>Passenger Pigeon</td><td>North America</td><td>1914</td><td>Overhunting</td></tr>
-<tr><td>Steller's Sea Cow</td><td>Bering Sea</td><td>1768</td><td>Hunting</td></tr>
-<tr><td>Smilodon</td><td>The Americas</td><td>About 10,000 years ago</td><td>Loss of prey</td></tr>
-<tr><td>Great Auk</td><td>North Atlantic</td><td>1844</td><td>Hunting, egg collecting</td></tr>
+  <tr>
+    <th>Animal</th>
+    <th>Place</th>
+    <th>Gone by</th>
+    <th>Main cause</th>
+  </tr>
+  <tr>
+    <td>Dodo</td>
+    <td>Mauritius</td>
+    <td>1660s</td>
+    <td>Hunting, invasive animals</td>
+  </tr>
+  <tr>
+    <td>Woolly Mammoth</td>
+    <td>Arctic</td>
+    <td>About 4,000 years ago</td>
+    <td>Climate change, hunting</td>
+  </tr>
+  <tr>
+    <td>Thylacine</td>
+    <td>Tasmania</td>
+    <td>1936</td>
+    <td>Hunting, habitat loss</td>
+  </tr>
+  <tr>
+    <td>Passenger Pigeon</td>
+    <td>North America</td>
+    <td>1914</td>
+    <td>Overhunting</td>
+  </tr>
+  <tr>
+    <td>Steller's Sea Cow</td>
+    <td>Bering Sea</td>
+    <td>1768</td>
+    <td>Hunting</td>
+  </tr>
+  <tr>
+    <td>Smilodon</td>
+    <td>The Americas</td>
+    <td>About 10,000 years ago</td>
+    <td>Loss of prey</td>
+  </tr>
+  <tr>
+    <td>Great Auk</td>
+    <td>North Atlantic</td>
+    <td>1844</td>
+    <td>Hunting, egg collecting</td>
+  </tr>
 </table>
-
-<h2>About Extinction</h2>
-<p>Extinction happens when every member of a species has died. It is a natural part of Earth's history, but human activities have caused many species to disappear faster than they normally would.</p>
-<p>Scientists study fossils, historical records, and other evidence to learn about extinct animals. This information helps us understand how environments change and why protecting wildlife is important.</p>
 
 <h2>Timeline</h2>
 <ol>
-<li>Smilodon: about 10,000 years ago</li>
-<li>Woolly Mammoth: about 4,000 years ago</li>
-<li>Dodo: 1660s</li>
-<li>Steller's Sea Cow: 1768</li>
-<li>Great Auk: 1844</li>
-<li>Passenger Pigeon: 1914</li>
-<li>Thylacine: 1936</li>
+  <li>Smilodon: about 10,000 years ago</li>
+  <li>Woolly Mammoth: about 4,000 years ago</li>
+  <li>Dodo: 1660s</li>
+  <li>Steller's Sea Cow: 1768</li>
+  <li>Great Auk: 1844</li>
+  <li>Passenger Pigeon: 1914</li>
+  <li>Thylacine: 1936</li>
 </ol>
-
-<h2>Interesting Facts About Extinct Animals</h2>
-<ul>
-<li><strong>Dodo:</strong> A flightless bird that lived on the island of Mauritius.</li>
-<li><strong>Woolly Mammoth:</strong> A large, hairy relative of modern elephants that lived during the Ice Age.</li>
-<li><strong>Thylacine:</strong> Also called the Tasmanian tiger, it was a carnivorous marsupial.</li>
-<li><strong>Passenger Pigeon:</strong> Once lived in huge flocks across North America.</li>
-<li><strong>Steller's Sea Cow:</strong> A large marine mammal that fed on kelp in the Bering Sea.</li>
-<li><strong>Smilodon:</strong> Often called the saber-toothed cat, it had long upper canine teeth.</li>
-<li><strong>Great Auk:</strong> A flightless seabird that lived in the North Atlantic.</li>
-</ul>
 
 <h2>Main Causes of Extinction</h2>
 <ul>
-<li>Overhunting</li>
-<li>Habitat destruction</li>
-<li>Invasive species</li>
-<li>Climate change</li>
+  <li>Overhunting</li>
+  <li>Habitat destruction</li>
+  <li>Invasive species</li>
+  <li>Climate change</li>
 </ul>
 <p>Learn more: <a href="https://www.iucnredlist.org" target="_blank">IUCN Red List</a></p>
 
 <h2>Join the Conservation List</h2>
 <form action="#" method="get">
-<label for="name">Your name</label>
-<input type="text" id="name" name="name" required>
 
-<label for="email">Email</label>
-<input type="email" id="email" name="email" required>
+  <label for="name">Your name</label>
+  <input type="text" id="name" name="name" required>
 
-<label for="fav">Favorite extinct animal</label>
-<select id="fav" name="fav">
-<option>Dodo</option>
-<option>Woolly Mammoth</option>
-<option>Thylacine</option>
-<option>Passenger Pigeon</option>
-<option>Steller's Sea Cow</option>
-<option>Smilodon</option>
-<option>Great Auk</option>
-</select>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
 
-<fieldset>
-<legend>Biggest threat today?</legend>
-<label><input type="radio" name="threat" value="hunting" checked> Hunting</label>
-<label><input type="radio" name="threat" value="habitat"> Habitat loss</label>
-<label><input type="radio" name="threat" value="climate"> Climate change</label>
-</fieldset>
+  <label for="fav">Favorite extinct animal</label>
+  <select id="fav" name="fav">
+    <option>Dodo</option>
+    <option>Woolly Mammoth</option>
+    <option>Thylacine</option>
+    <option>Passenger Pigeon</option>
+    <option>Steller's Sea Cow</option>
+    <option>Smilodon</option>
+    <option>Great Auk</option>
+  </select>
 
-<p><input type="checkbox" name="updates"> Send me updates</p>
+  <fieldset>
+    <legend>Biggest threat today?</legend>
+    <label><input type="radio" name="threat" value="hunting" checked> Hunting</label>
+    <label><input type="radio" name="threat" value="habitat"> Habitat loss</label>
+    <label><input type="radio" name="threat" value="climate"> Climate change</label>
+    <label><input type="radio" name="threat" value="catastrophic"> Catastrophic events</label>
+  </fieldset>
 
-<label for="msg">Message</label>
-<textarea id="msg" name="msg" rows="3"></textarea>
+  <label for="msg">Message</label>
+  <textarea id="msg" name="msg" rows="3"></textarea>
 
-<input type="submit" value="Submit">
+  <input type="submit" value="Submit">
 </form>
-
-<p style="color:#6f665a;text-align:center;">Dates are approximate.</p>
 
 </body>
 </html>
