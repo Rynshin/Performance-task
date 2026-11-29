@@ -4,52 +4,48 @@
   <title>Gone Forever: Extinct Animals</title>
 
   <style>
-  
+
     body {font-family: Georgia, "Times New Roman", serif;
-          background-color: #f4efe6;
+          background-color: #d8d0bc;
           background-image: url("animal.jpg");
           background-size: cover;
-          background-repeat: no-repeat;
           background-attachment: fixed;
-          color: #2b2620;
+          color: #3a342a;
           max-width: 720px;
           margin: 0 auto;
           padding: 16px;
           line-height: 1.5;}
 
-    h1 {color: #9a4a1f;
+    h1 {color: #4a5a3a;
         font-size: 36px;
-        text-align: center;
-        margin-bottom: 4px;}
+        text-align: center;}
 
-    h2 {color: #9a4a1f;
+    h2 {color: #4a5a3a;
         font-size: 24px;
         margin-top: 32px;}
 
-    li {margin-bottom: 6px;}
+    a {color: #4a5a3a;}
 
     .center {text-align: center;}
 
-    .gray {color: #6f665a;}
+    .gray {color: #5a5345;}
 
-    table {background-color: #fffaf0;
-           box-shadow: 3px 3px 8px #c9bfae;
+    table {background-color: #fbf7ee;
            width: 100%;
            border-collapse: collapse;
            font-size: 14px;}
 
-    th {border: 1px solid #e0d6c4;
+    th {border: 2px solid #bfb49a;
         padding: 8px;
         text-align: left;
-        background-color: #9a4a1f;
-        color: #ffffff;}
+        background-color: #4a5a3a;
+        color: #fbf7ee;}
 
-    td {border: 1px solid #e0d6c4;
+    td {border: 2px solid #bfb49a;
         padding: 8px;}
 
-    form {background-color: #fffaf0;
-          box-shadow: 3px 3px 8px #c9bfae;
-          border: 1px solid #e0d6c4;
+    form {background-color: #fbf7ee;
+          border: 1px solid #bfb49a;
           border-radius: 12px;
           padding: 18px;}
 
@@ -60,53 +56,38 @@
     input[type="text"] {width: 100%;
                         box-sizing: border-box;
                         padding: 10px;
-                        border: 1px solid #c9bfae;
-                        border-radius: 6px;
-                        font-size: 16px;
-                        font-family: inherit;}
+                        border: 1px solid #bfb49a;
+                        font-size: 16px;}
 
     input[type="email"] {width: 100%;
                          box-sizing: border-box;
                          padding: 10px;
-                         border: 1px solid #c9bfae;
-                         border-radius: 6px;
-                         font-size: 16px;
-                         font-family: inherit;}
+                         border: 1px solid #bfb49a;
+                         font-size: 16px;}
 
     select {width: 100%;
             box-sizing: border-box;
             padding: 10px;
-            border: 1px solid #c9bfae;
-            border-radius: 6px;
-            font-size: 16px;
-            font-family: inherit;}
+            border: 1px solid #bfb49a;
+            font-size: 16px;}
 
     textarea {width: 100%;
               box-sizing: border-box;
               padding: 10px;
-              border: 1px solid #c9bfae;
-              border-radius: 6px;
-              font-size: 16px;
-              font-family: inherit;}
+              border: 1px solid #bfb49a;
+              font-size: 16px;}
 
-    fieldset {border: 1px solid #c9bfae;
-              border-radius: 6px;
-              margin-top: 12px;}
+    fieldset {margin-top: 12px;}
 
     fieldset label {display: inline;
                     font-weight: normal;
                     margin-top: 0;}
 
-    label.checkbox {display: inline;
-                    font-weight: normal;
-                    margin-top: 0;}
-
-    input[type="submit"] {background-color: #9a4a1f;
-                          color: #ffffff;
+    input[type="submit"] {background-color: #4a5a3a;
+                          color: #fbf7ee;
                           border: none;
                           padding: 10px 20px;
                           margin-top: 14px;
-                          border-radius: 6px;
                           font-size: 16px;}
   </style>
 </head>
@@ -194,7 +175,7 @@
 <p>Learn more: <a href="https://www.iucnredlist.org" target="_blank">IUCN Red List</a></p>
 
 <h2>Join the Conservation List</h2>
-<form action="#" method="get">
+<form>
 
   <label for="name">Your name</label>
   <input type="text" id="name" name="name" required>
